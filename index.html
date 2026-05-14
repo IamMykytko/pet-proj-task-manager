@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="src/favicon.png" type="image/x-icon" />
+    <title>Pet-project "Task Manager" created by IamMykytko</title>
+    <meta
+      name="description"
+      content="Pet-project ''Task Manager'' created by IamMykytko, written in JS (Vanilla) + Bootstrap-layout"
+    />
+    <link
+      rel="stylesheet"
+      href="node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header></header>
+    <nav></nav>
+    <aside></aside>
+    <main>
+      <div id="page bg-primary bg-gradient text-white min-vh-100">
+        <div id="container-fluid mt-5">
+          <div id="page-title">
+            <p>Менеджер завдань</p>
+          </div>
+          <div id="program">
+            <p>Форма заповнення інформації про завдання:</p>
+            <form id="task-manager-form">
+              <div class="task-manager-inputs">
+                <input
+                  type="text"
+                  id="task-manager-title"
+                  placeholder="Введіть назву завдання"
+                  required
+                />
+                <input
+                  type="text"
+                  id="task-manager-description"
+                  placeholder="Введіть опису завдання"
+                  required
+                />
+              </div>
+              <button type="submit">Add Task</button>
+            </form>
+            <ul id="task-manager-list"></ul>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+
+  <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</html>
